@@ -1,5 +1,4 @@
-s# Changelog View
-
+# Changelog View
 ---
 
 ## Safi 4.2 Updates
